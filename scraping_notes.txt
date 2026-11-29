@@ -1,0 +1,24 @@
+--- CINEMAS_WARSAW_POLAND ---
+SCRAPING - POSSIBLE?
+
+1. ILUZJON: 
+	It's possible to gather all of the necessary data. That includes
+	number of available seats per screening.
+	Scraping Frequency: hourly
+	Number of hits: <100
+2. MURANOW:
+	Seats occupancy ifo is not available. For this reason,
+	we'll need to pass on that one.
+3. ATLANTIC:
+	Scraping possible. There is no direct number of seats
+	taken/free info present on the page for individual
+	screenings. However, we can count both taken seats and
+	all seats on each hall.
+4. KINOTEKA:
+	Scraping easily accessable, API exists and provides info
+	about each screening's occupancy. Scraping workflow:
+			1. Derive url for each screening
+			2. Parse screeningId
+			3. Send API request with screeningID
+			   as params
+
